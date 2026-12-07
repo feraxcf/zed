@@ -224,6 +224,9 @@
       "ctrl-g": "go_to_line::Toggle",
       "°": "editor::AlignSelections",
       "shift-l": "editor::AlignSelections",
+      "ctrl-b": "editor::ToggleBookmark",
+      "alt-b": "editor::GoToNextBookmark",
+      "alt-B": "editor::GoToPreviousBookmark",
       
       "ctrl->": "editor::GoToDefinition",
       
@@ -477,7 +480,9 @@
       "ctrl-c":  "markdown::Copy",
       "shift-a": "agent::AllowOnce",
       "shift-x": "agent::RejectOnce",
-      // "shift-f": "panel",
+      "shift-f": "workspace::ToggleZoom",
+      "ctrl-.": "agent::AddSelectionToThread",
+      "ctrl-,": "agent::OpenSettings",
     },
   },
 ]
